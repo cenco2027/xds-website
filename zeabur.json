@@ -1,0 +1,9 @@
+{
+  "name": "xds-website",
+  "buildCommand": "echo 'No build needed for static site'",
+  "outputDirectory": ".",
+  "installCommand": "npm install",
+  "startCommand": "npx serve -s . -l $PORT",
+  "regions": ["hkg1", "sfo1"]
+}
+

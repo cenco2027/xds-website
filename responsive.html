@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <title>XDS - About Us</title>
+    <link rel="stylesheet" href="responsive-styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/mobile/mobile-logo.svg" alt="XDS Logo" class="logo-mobile">
+            <img src="images/tablet/tablet-logo.svg" alt="XDS Logo" class="logo-tablet">
+        </div>
+        
+        <!-- Desktop/Tablet Navigation Links -->
+        <div class="nav-links">
+            <a href="#bicycles" class="nav-link">BICYCLES</a>
+            <a href="#about" class="nav-link active">ABOUT US</a>
+            <a href="#technology" class="nav-link">OUR TECHNOLOGY</a>
+            <a href="#contact" class="nav-link">CONTACT</a>
+        </div>
+        
+        <!-- Mobile Hamburger Menu -->
+        <button class="hamburger-menu" id="hamburgerMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenuOverlay">
+        <div class="mobile-menu">
+            <button class="close-menu" id="closeMenu">&times;</button>
+            <nav class="mobile-nav">
+                <a href="#bicycles" class="mobile-nav-link">BICYCLES</a>
+                <a href="#about" class="mobile-nav-link active">ABOUT US</a>
+                <a href="#technology" class="mobile-nav-link">OUR TECHNOLOGY</a>
+                <a href="#contact" class="mobile-nav-link">CONTACT</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Hero Section with Video Background -->
+    <section class="hero-section">
+        <!-- Video Background (Auto Loop) -->
+        <div class="hero-video-container">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <!-- 使用HandBrake优化的压缩版本（RF23, Web Optimized） -->
+                <source src="images/videos/Tdf Bike-Final-2K.1.mp4" type="video/mp4">
+                <!-- Fallback to image if video not available -->
+                <img src="images/tablet/tablet-bg-hero.png" alt="Hero Background">
+            </video>
+        </div>
+        
+        <!-- Fallback images for mobile (videos may be too heavy) -->
+        <div class="hero-bg hero-bg-fallback">
+            <img src="images/mobile/mobile-bg-hero.png" alt="Hero Background" class="hero-bg-mobile">
+            <img src="images/tablet/tablet-bg-hero.png" alt="Hero Background" class="hero-bg-tablet">
+        </div>
+        
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">You may not know our name, but you've likely sold our work.</h1>
+            <p class="hero-subtitle">Innovation behind the world's leading bikes.</p>
+        </div>
+    </section>
+
+    <!-- Section 1: Image + Card (Mobile: stacked, Tablet/Desktop: side by side) -->
+    <section class="content-section section-1">
+        <div class="image-container">
+            <img src="images/mobile/mobile-pic-1.png" alt="XDS Bikes" class="content-image-mobile">
+            <img src="images/tablet/tablet-pic-1.png" alt="XDS Bikes" class="content-image-tablet">
+        </div>
+        <div class="card-container card-1">
+            <h2 class="card-title">You've Sold Bikes We've Built — Now Meet the Brand Behind Them</h2>
+            <p class="card-text">For nearly 30 years, XDS has been the silent force behind some of the world's most trusted bicycles. With over 10 million bikes produced annually, our manufacturing lines supply global brands, international markets, and — starting now — our own name in partnership with U.S. retailers.</p>
+        </div>
+    </section>
+
+    <!-- Text Section -->
+    <section class="text-section">
+        <h2 class="section-title">From a Lab in Shenzhen to a Global Cycling Powerhouse</h2>
+        <p class="section-text">We began in 1995 as a small engineering lab in Shenzhen. Today, we operate one of the world's largest and most advanced bike manufacturing ecosystems — spanning 450 acres, with industry-leading carbon fiber, aluminum, e-bike, and smart production lines.</p>
+        <p class="section-text">Our frames have powered riders on UCI tracks and Olympic courses. Our city bikes are pedaled daily across New York, Berlin, and Tokyo. And our technology — developed entirely in-house — turns single strands of carbon fiber into race-worthy bikes that millions trust every day.</p>
+    </section>
+
+    <!-- Section 2: Card + Image (Mobile: stacked, Tablet/Desktop: reversed) -->
+    <section class="content-section section-2">
+        <div class="card-container card-2">
+            <h2 class="card-title">Built with Purpose, Backed by Innovation</h2>
+            <p class="card-text">We believe cycling is more than movement. It's freedom, health, sustainability — and a way to build something lasting. That belief drives our mission to support low-carbon living, innovate relentlessly, and manufacture smarter.</p>
+            <p class="card-text">We're not just building bikes. We're building a better way forward — lighter, electric, and smarter — one ride at a time.</p>
+        </div>
+        <div class="image-container">
+            <img src="images/mobile/mobile-pic-2.png" alt="Innovation" class="content-image-mobile">
+            <img src="images/tablet/tablet-pic-2.png" alt="Innovation" class="content-image-tablet">
+        </div>
+    </section>
+
+    <!-- Section 3: Image + Card (Mobile: stacked, Tablet/Desktop: side by side) -->
+    <section class="content-section section-3">
+        <div class="image-container">
+            <img src="images/mobile/mobile-pic-3.png" alt="Partnership" class="content-image-mobile">
+            <img src="images/tablet/tablet-pic-3.png" alt="Partnership" class="content-image-tablet">
+        </div>
+        <div class="card-container card-3">
+            <h2 class="card-title">A New Chapter: Made for Dealers, Not Just Riders</h2>
+            <p class="card-text">XDS is now writing a new chapter in North America. We're not entering the market to compete with independent bike shops — we're here to fuel them.</p>
+            <p class="card-text">In a landscape crowded by margin pressure and top-down demands, we offer something different: world-class bikes, strong dealer margins, and a business model built around partnership, not control. We're here to work with shops — not around them.</p>
+        </div>
+    </section>
+
+    <!-- Welcome Message -->
+    <section class="welcome-section">
+        <h2 class="welcome-text">If you've been looking for a brand that lets you lead, welcome.</h2>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer class="footer-section">
+        <div class="footer-container">
+            <div class="footer-signup">
+                <h3 class="footer-title">Be the first to know about product launches</h3>
+                <button class="btn-signup">
+                    <span>Sign up</span>
+                    <svg width="14" height="9" viewBox="0 0 14 9" fill="none">
+                        <path d="M10 0L14.4 4.4L10 8.8M14.4 4.4H0" stroke="currentColor" stroke-width="1.2"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="footer-contact">
+                <div class="social-icons">
+                    <img src="images/mobile/mobile-social-icons.svg" alt="Social Media Icons" class="social-icons-mobile">
+                    <img src="images/tablet/tablet-social-icons.svg" alt="Social Media Icons" class="social-icons-tablet">
+                </div>
+                <div class="divider"></div>
+                <div class="contact-info">
+                    <a href="mailto:hello@xds.co" class="contact-link">hello@xds.co</a>
+                    <a href="tel:949-817-2115" class="contact-link">949-817-2115</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="responsive-script.js"></script>
+</body>
+</html>
+

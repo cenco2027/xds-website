@@ -1,0 +1,25 @@
+{
+  "name": "xds-companime-website",
+  "version": "1.0.0",
+  "description": "XDS bicycle company website - Responsive design for desktop, tablet, and mobile",
+  "main": "responsive.html",
+  "scripts": {
+    "start": "npx serve -s . -l 8080",
+    "dev": "npx http-server -p 8000 -o responsive.html",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "xds",
+    "bicycle",
+    "responsive",
+    "website",
+    "figma"
+  ],
+  "author": "cenco <3044117306@qq.com>",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
+
+
