@@ -1,0 +1,423 @@
+/* ========================================
+   TECHNOLOGY PAGE SPECIFIC STYLES
+   ======================================== */
+
+/* Technology Page Body */
+.tech-page {
+    background: #FFFFFF;
+}
+
+/* ========================================
+   TECHNOLOGY HERO SECTION
+   ======================================== */
+
+.tech-hero-section {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    max-height: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.tech-hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.tech-hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.tech-hero-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, rgba(137, 156, 166, 1) 0%, rgba(255, 255, 255, 1) 100%);
+    z-index: 1;
+}
+
+.tech-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1400px;
+    width: 90%;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.tech-hero-title {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    font-size: 96px;
+    line-height: 1em;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.tech-hero-subtitle {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 1.25em;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.tech-hero-description {
+    background: rgba(102, 124, 124, 0.2);
+    backdrop-filter: blur(24px);
+    border-radius: 10px;
+    padding: 40px;
+    max-width: 844px;
+}
+
+.tech-hero-description p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.21em;
+    color: #FFFFFF;
+    margin: 0 0 15px 0;
+}
+
+.tech-hero-description p:last-child {
+    margin-bottom: 0;
+}
+
+/* ========================================
+   WAVE DIVIDER
+   ======================================== */
+
+.wave-divider {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-top: -2px;
+}
+
+.wave-divider svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ========================================
+   INTRODUCTION SECTION
+   ======================================== */
+
+.tech-intro-section {
+    background: #FFFFFF;
+    padding: 80px 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tech-intro-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1.21em;
+    color: #3D4949;
+    text-align: center;
+    margin: 0 auto 30px;
+    max-width: 1144px;
+}
+
+.tech-intro-text:last-child {
+    margin-bottom: 0;
+}
+
+/* ========================================
+   TECHNOLOGY FEATURES SECTIONS
+   ======================================== */
+
+.tech-features-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 1728px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.tech-features-section.section-1 {
+    flex-direction: row;
+}
+
+.tech-features-section.section-2 {
+    flex-direction: row-reverse;
+}
+
+.tech-card {
+    flex: 1;
+    min-width: 0;
+    border-radius: 10px;
+    padding: 60px 40px;
+    color: #FFFFFF;
+}
+
+.tech-card-1 {
+    background: #A6B6B6;
+}
+
+.tech-card-2 {
+    background: #131717;
+}
+
+.tech-card-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 1.22em;
+    margin: 0 0 30px 0;
+}
+
+.tech-card-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.22em;
+    margin: 0 0 20px 0;
+}
+
+.tech-card-text:last-child {
+    margin-bottom: 0;
+}
+
+.tech-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.tech-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* ========================================
+   SMART PRODUCTION SECTION
+   ======================================== */
+
+.tech-production-section {
+    position: relative;
+    width: 100%;
+    min-height: 869px;
+    margin: 60px 0;
+    overflow: hidden;
+    border-radius: 10px;
+    display: flex;
+    align-items: flex-start;
+    padding: 80px 40px;
+}
+
+.production-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.production-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.production-bg::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(179deg, rgba(137, 156, 166, 1) 49%, rgba(255, 255, 255, 0) 83%);
+}
+
+.production-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    padding: 40px;
+}
+
+.production-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1.22em;
+    color: #FFFFFF;
+    margin: 0 0 30px 0;
+}
+
+.production-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.22em;
+    color: #FFFFFF;
+    margin: 0 0 20px 0;
+}
+
+.production-text:last-child {
+    margin-bottom: 0;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - TABLET
+   ======================================== */
+
+@media (max-width: 1024px) {
+    .tech-hero-title {
+        font-size: 64px;
+    }
+
+    .tech-hero-subtitle {
+        font-size: 32px;
+    }
+
+    .tech-hero-description {
+        padding: 30px;
+    }
+
+    .tech-hero-description p {
+        font-size: 18px;
+    }
+
+    .tech-intro-text {
+        font-size: 24px;
+    }
+
+    .tech-card {
+        padding: 40px 30px;
+    }
+
+    .tech-card-title {
+        font-size: 20px;
+    }
+
+    .tech-card-text {
+        font-size: 18px;
+    }
+
+    .production-title {
+        font-size: 24px;
+    }
+
+    .production-text {
+        font-size: 18px;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+   ======================================== */
+
+@media (max-width: 767px) {
+    .tech-hero-section {
+        min-height: 500px;
+        height: 70vh;
+    }
+
+    .tech-hero-content {
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    .tech-hero-title {
+        font-size: 40px;
+    }
+
+    .tech-hero-subtitle {
+        font-size: 24px;
+    }
+
+    .tech-hero-description {
+        padding: 20px;
+    }
+
+    .tech-hero-description p {
+        font-size: 16px;
+    }
+
+    .tech-intro-section {
+        padding: 60px 20px;
+    }
+
+    .tech-intro-text {
+        font-size: 18px;
+    }
+
+    .tech-features-section {
+        flex-direction: column !important;
+        margin: 40px auto;
+    }
+
+    .tech-card {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .tech-card-title {
+        font-size: 18px;
+    }
+
+    .tech-card-text {
+        font-size: 16px;
+    }
+
+    .tech-image {
+        width: 100%;
+    }
+
+    .tech-production-section {
+        min-height: auto;
+        padding: 60px 20px;
+    }
+
+    .production-content {
+        padding: 20px;
+    }
+
+    .production-title {
+        font-size: 20px;
+    }
+
+    .production-text {
+        font-size: 16px;
+    }
+}
+
+/* ========================================
+   NAVIGATION BAR OVERRIDE FOR TECH PAGE
+   ======================================== */
+
+.tech-page .navbar {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+/* ========================================
+   FOOTER OVERRIDE FOR TECH PAGE
+   ======================================== */
+
+.tech-page .footer-title {
+    font-size: 40px;
+}
+
